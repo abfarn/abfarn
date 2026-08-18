@@ -1,0 +1,30 @@
+{
+  "name": "whatsapp-agent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A WhatsApp AI agent that replies in DMs and groups via Baileys.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "dev": "tsx watch src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test src/**/*.test.ts"
+  },
+  "dependencies": {
+    "@hapi/boom": "^10.0.1",
+    "@whiskeysockets/baileys": "6.7.24",
+    "dotenv": "^16.6.1",
+    "openai": "^5.12.2",
+    "pino": "^9.9.0",
+    "qrcode-terminal": "^0.12.0",
+    "tsx": "^4.20.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.17.0",
+    "@types/qrcode-terminal": "^0.12.2",
+    "typescript": "^5.9.2"
+  }
+}
